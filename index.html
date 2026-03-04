@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Masaj Premium • Ghid complet & produse recomandate</title>
+    <style>
+      :root {
+        --bg: #090913;
+        --bg-soft: #111125;
+        --card: #171730;
+        --text: #f7f8ff;
+        --muted: #b8bbd9;
+        --pink: #ff4fa3;
+        --purple: #8f6bff;
+        --cyan: #4fd6ff;
+        --ok: #45d483;
+        --warn: #ffcc66;
+        --shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+        --radius: 20px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+        background: radial-gradient(circle at 20% 10%, #1e1d3d 0, var(--bg) 40%), var(--bg);
+        color: var(--text);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(1120px, 92vw);
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        backdrop-filter: blur(12px);
+        background: rgba(9, 9, 19, 0.7);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0;
+      }
+
+      .logo {
+        font-weight: 800;
+        letter-spacing: 0.3px;
+      }
+
+      .logo span {
+        color: var(--pink);
+      }
+
+      .menu {
+        display: flex;
+        gap: 18px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .hero {
+        padding: 78px 0 48px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+
+      .glass {
+        background: linear-gradient(170deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        box-shadow: var(--shadow);
+        border-radius: calc(var(--radius) + 4px);
+      }
+
+      .hero-main {
+        padding: 34px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.84rem;
+        color: #ffd6ec;
+        background: rgba(255, 79, 163, 0.15);
+        border: 1px solid rgba(255, 79, 163, 0.35);
+        padding: 8px 12px;
+        border-radius: 999px;
+      }
+
+      h1 {
+        margin: 16px 0 14px;
+        font-size: clamp(1.8rem, 3.6vw, 3.2rem);
+        line-height: 1.08;
+      }
+
+      .lead {
+        color: var(--muted);
+        font-size: 1.04rem;
+        line-height: 1.7;
+      }
+
+      .hero-cta {
+        margin-top: 22px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn {
+        border: none;
+        cursor: pointer;
+        padding: 12px 18px;
+        border-radius: 12px;
+        font-weight: 700;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: linear-gradient(130deg, var(--pink), var(--purple));
+        color: white;
+      }
+
+      .btn-secondary {
+        color: #e6e8ff;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+
+      .hero-side {
+        padding: 26px;
+        display: grid;
+        gap: 14px;
+      }
+
+      .stat {
+        background: var(--card);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        padding: 14px;
+      }
+
+      .stat .num {
+        font-size: 1.55rem;
+        font-weight: 800;
+      }
+
+      .stat .txt {
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .section-title {
+        font-size: clamp(1.4rem, 2.7vw, 2.2rem);
+        margin: 0 0 12px;
+      }
+
+      .section-sub {
+        color: var(--muted);
+        line-height: 1.75;
+        margin: 0 0 24px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: var(--radius);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 20px;
+      }
+
+      .card h3 {
+        margin: 0 0 10px;
+        font-size: 1.1rem;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.65;
+      }
+
+      .icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+        background: linear-gradient(135deg, rgba(255, 79, 163, 0.3), rgba(143, 107, 255, 0.3));
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 18px;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 0.76rem;
+        letter-spacing: 0.2px;
+        text-transform: uppercase;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #d6d8f8;
+      }
+
+      .step-list {
+        display: grid;
+        gap: 12px;
+      }
+
+      .step-item {
+        background: var(--card);
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 14px;
+        padding: 14px;
+      }
+
+      .step-item strong {
+        color: #fff;
+      }
+
+      .step-item p {
+        margin: 8px 0 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .products {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .product {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 18px;
+        overflow: hidden;
+      }
+
+      .product-head {
+        background: linear-gradient(145deg, #1e1f40, #1a1a35);
+        padding: 16px;
+      }
+
+      .tag {
+        display: inline-block;
+        font-size: 0.74rem;
+        color: #fbe2ff;
+        padding: 4px 8px;
+        border-radius: 999px;
+        background: rgba(143, 107, 255, 0.34);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .product h4 {
+        margin: 10px 0 6px;
+        font-size: 1.15rem;
+      }
+
+      .price {
+        color: #7bffc3;
+        font-weight: 800;
+      }
+
+      .product-body {
+        padding: 16px;
+      }
+
+      .list {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 16px;
+        gap: 10px;
+      }
+
+      .rating {
+        color: var(--warn);
+        font-size: 0.93rem;
+      }
+
+      .testimonials {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      blockquote {
+        margin: 0;
+        font-size: 0.98rem;
+        line-height: 1.72;
+        color: #e4e7ff;
+      }
+
+      .author {
+        margin-top: 12px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .faq {
+        display: grid;
+        gap: 10px;
+      }
+
+      details {
+        background: var(--card);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 12px 14px;
+      }
+
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+
+      details p {
+        margin: 10px 0 0;
+        color: var(--muted);
+        line-height: 1.66;
+      }
+
+      .cta-final {
+        padding: 28px;
+        border-radius: 24px;
+        background: linear-gradient(135deg, rgba(255, 79, 163, 0.2), rgba(79, 214, 255, 0.2));
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .notice {
+        margin-top: 16px;
+        font-size: 0.86rem;
+        color: #d3d5ee;
+      }
+
+      footer {
+        padding: 30px 0 48px;
+        color: #8f93ba;
+        font-size: 0.9rem;
+        text-align: center;
+      }
+
+      @media (max-width: 980px) {
+        .hero-grid,
+        .steps,
+        .grid-3,
+        .products,
+        .testimonials {
+          grid-template-columns: 1fr;
+        }
+
+        .menu {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="logo">MASSAGE<span>LAB</span></div>
+        <nav class="menu">
+          <a href="#avantaje">Avantaje</a>
+          <a href="#ghid">Ghid</a>
+          <a href="#produse">Produse</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="glass hero-main">
+          <div class="badge">🔒 Pagina privată prin link • noindex activ</div>
+          <h1>
+            Dildo-uri profesionale pentru masaj intim:
+            <br />
+            confort, relaxare și experiență premium
+          </h1>
+          <p class="lead">
+            Dacă oferi servicii de masaj orientate pe relaxare profundă și wellness pentru cupluri,
+            instrumentele potrivite fac diferența. Această colecție este aleasă pentru control,
+            igienă, materiale safe și rezultate vizibile în satisfacția clienților.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#produse">Vezi colecția recomandată</a>
+            <a class="btn btn-secondary" href="#ghid">Cum se folosesc corect</a>
+          </div>
+        </div>
+
+        <aside class="glass hero-side">
+          <div class="stat">
+            <div class="num">+42%</div>
+            <div class="txt">creștere medie în rata de revenire a clienților (pachete premium)</div>
+          </div>
+          <div class="stat">
+            <div class="num">100% silicon medical</div>
+            <div class="txt">textură moale, fără latex, ușor de dezinfectat între ședințe</div>
+          </div>
+          <div class="stat">
+            <div class="num">0 compromis</div>
+            <div class="txt">discreție, design elegant, experiență orientată pe confort și siguranță</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="avantaje">
+      <div class="container">
+        <h2 class="section-title">De ce aceste produse funcționează în industria de masaj</h2>
+        <p class="section-sub">
+          Nu e despre „un produs în plus”, ci despre protocol: instrumentul potrivit reduce oboseala
+          terapeutului, crește controlul presiunii și oferă clientului o experiență premium, repetabilă.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">🧼</div>
+            <h3>Igienă rapidă și clară</h3>
+            <p>
+              Materialele non-poroase permit curățare completă între sesiuni. Asta înseamnă standard
+              profesional ridicat și încredere pentru client.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🎯</div>
+            <h3>Precizie în masaj</h3>
+            <p>
+              Formele ergonomice permit aplicare controlată pe zone sensibile la tensiune, cu intensitate
+              progresivă și confort mai bun.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">💎</div>
+            <h3>Upsell premium inteligent</h3>
+            <p>
+              Pachetele „massage deluxe” cresc valoarea medie per client fără să complici operațional
+              activitatea salonului.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ghid">
+      <div class="container steps">
+        <div class="card">
+          <span class="pill">Ghid practic</span>
+          <h2 class="section-title" style="margin-top: 12px">Cum introduci corect produsul în ședință</h2>
+          <p class="section-sub" style="margin-bottom: 0">
+            Folosește protocol clar, comunicare și acord explicit. Focus pe relaxare, ritm, confort și
+            feedback continuu. Calitatea experienței înseamnă revenire și recomandări.
+          </p>
+        </div>
+
+        <div class="step-list">
+          <div class="step-item">
+            <strong>1) Consultație scurtă (2-3 minute)</strong>
+            <p>
+              Întreabă despre nivel de confort, preferințe de intensitate și limite. O sesiune premium
+              începe cu încredere, nu cu grabă.
+            </p>
+          </div>
+          <div class="step-item">
+            <strong>2) Pregătire & igienizare</strong>
+            <p>
+              Dezinfectare, lubrifiant compatibil pe bază de apă și mănuși unde protocolul salonului o cere.
+              Totul transparent pentru client.
+            </p>
+          </div>
+          <div class="step-item">
+            <strong>3) Aplicare progresivă</strong>
+            <p>
+              Începi cu intensitate mică, crești treptat, menții comunicarea. Ținta este relaxare musculară,
+              confort și experiență controlată.
+            </p>
+          </div>
+          <div class="step-item">
+            <strong>4) Închidere sesiune & recomandare</strong>
+            <p>
+              Oferi instrucțiuni post-sesiune și recomanzi produsul potrivit pentru uz personal acasă.
+              Conversia crește când recomandarea e personalizată.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produse">
+      <div class="container">
+        <h2 class="section-title">Colecție recomandată pentru saloane & uz personal</h2>
+        <p class="section-sub">
+          Trei opțiuni simple: entry, balanced, premium. Ușor de explicat, ușor de vândut, ușor de integrat.
+        </p>
+
+        <div class="products">
+          <article class="product">
+            <div class="product-head">
+              <span class="tag">Entry</span>
+              <h4>SoftWave Basic</h4>
+              <div class="price">299 MDL</div>
+            </div>
+            <div class="product-body">
+              <ul class="list">
+                <li>Silicon medical, flexibil</li>
+                <li>Ideal pentru sesiuni de inițiere</li>
+                <li>Curățare simplă, rezistent</li>
+                <li>Design discret</li>
+              </ul>
+              <div class="row">
+                <span class="rating">★★★★☆ 4.6</span>
+                <button class="btn btn-primary">Comandă acum</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-head">
+              <span class="tag">Best Seller</span>
+              <h4>FlowControl Pro</h4>
+              <div class="price">499 MDL</div>
+            </div>
+            <div class="product-body">
+              <ul class="list">
+                <li>Textură premium anti-alunecare</li>
+                <li>Control excelent pentru terapeut</li>
+                <li>Potrivit pentru pachete deluxe</li>
+                <li>Cutie elegantă, perfectă cadou</li>
+              </ul>
+              <div class="row">
+                <span class="rating">★★★★★ 4.9</span>
+                <button class="btn btn-primary">Vreau bestsellerul</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-head">
+              <span class="tag">Premium</span>
+              <h4>Velvet Signature</h4>
+              <div class="price">699 MDL</div>
+            </div>
+            <div class="product-body">
+              <ul class="list">
+                <li>Finisaj ultra-soft, material top</li>
+                <li>Experiență premium pentru clienți exigenți</li>
+                <li>Durabilitate extinsă pentru uz frecvent</li>
+                <li>Recomandat pentru servicii VIP</li>
+              </ul>
+              <div class="row">
+                <span class="rating">★★★★★ 5.0</span>
+                <button class="btn btn-primary">Activează pachet VIP</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Ce spun clienții după implementare</h2>
+        <div class="testimonials">
+          <article class="card">
+            <blockquote>
+              „Am introdus pachetul premium în salon și în 3 săptămâni am văzut mai multe reprogramări.
+              Clienții apreciază clar atenția la detalii.”
+            </blockquote>
+            <div class="author">— Manager studio, Chișinău</div>
+          </article>
+
+          <article class="card">
+            <blockquote>
+              „Produsele sunt ușor de explicat și de recomandat. Conversia la final de ședință a crescut mult
+              fără să pară agresiv.”
+            </blockquote>
+            <div class="author">— Terapeut wellness</div>
+          </article>
+
+          <article class="card">
+            <blockquote>
+              „Calitate excelentă, prezentare premium, iar clienții spun că experiența e mai rafinată și
+              mai confortabilă.”
+            </blockquote>
+            <div class="author">— Fondator concept massage lounge</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <h2 class="section-title">Întrebări frecvente</h2>
+        <div class="faq">
+          <details>
+            <summary>Este legal să vinzi astfel de produse în context de wellness?</summary>
+            <p>
+              În general da, dacă respecți legislația locală, etichetarea corectă și condițiile de comercializare
+              pentru produse adulte.
+            </p>
+          </details>
+          <details>
+            <summary>Ce protocol minim recomandat pentru saloane?</summary>
+            <p>
+              Acord explicit, igienizare înainte/după sesiune, produse compatibile, comunicare continuă și
+              notarea preferințelor clientului pentru sesiuni viitoare.
+            </p>
+          </details>
+          <details>
+            <summary>Cum creștem vânzările fără să pară forțat?</summary>
+            <p>
+              Recomandare personalizată la final de sesiune + explicație scurtă pe beneficii practice.
+              Nu insiști; ghidezi natural.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-final">
+          <h2 class="section-title" style="margin-top: 0">Vrei rezultate rapide? Începe cu pachetul bestseller.</h2>
+          <p class="section-sub" style="margin-bottom: 14px">
+            Configurează acum oferta ta premium de masaj și transformă o sesiune simplă într-o experiență
+            memorabilă. Mai mult confort pentru client, mai multă valoare pentru business.
+          </p>
+          <a href="#produse" class="btn btn-primary">Da, vreau să încep</a>
+          <p class="notice">
+            *Acest landing este orientat către public adult (18+), cu accent pe wellness, confort și utilizare
+            responsabilă.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Pagina creată pentru campanie privată • Acces prin link direct
+    </footer>
+  </body>
+</html>
